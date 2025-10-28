@@ -1,6 +1,6 @@
 # Valorant-API
 
-A Valorant-API é uma API que contém diversas informações relacionadas a elementos presentes dentro do jogo eletrônico Valorant, feita de fãs para outros fãs utilizarem como meio de estudo e diversão, sem fins lucrativos. É possível acessar sua área inicial a partir do link: https://valorant-api.com/ . 
+A Valorant-API é uma API que contém diversas informações relacionadas a elementos presentes dentro do jogo eletrônico Valorant, feita de fãs para outros fãs utilizarem como meio de estudo e diversão, sem fins lucrativos. Sua principal linguagem é o inglês americano. É possível acessar sua área inicial a partir do link: https://valorant-api.com/ . 
 
 <br>
 
