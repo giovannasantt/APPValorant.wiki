@@ -1,1 +1,1 @@
-Welcome to the APPValorant wiki!
+Seja bem vinco a Wiki de explicação relativa ao projeto APPValorant, nas seguintes sessões você poderá ler informações e explicações relacionadas ao aplicativo que está sendo desenvolvido, seu dicionário de dados, design e prototipação
