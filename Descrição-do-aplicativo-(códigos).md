@@ -1,32 +1,32 @@
-# Endpoints
+# 1.Endpoints
 
-### /v1/agents
+### 1.1. /v1/agents
 
 - Retorna todos os agentes e habilidades disponíveis na API. 
 
 <br>
 
-### /v1/agents/{agentUuid}
+### 1.2. /v1/agents/{agentUuid}
 
 - Retorna um agente em específico (o que será mais utilizado).
 
 <br>
 
-# Parâmetros
+# 2.Parâmetros
 
-## language:
+## 2.1.language:
 - Define a língua, é do tipo string, tem como seu padrão o inglês (en-US) e não é obrigatório.
-### As línguas disponíveis são:
+### 2.1.1.As línguas disponíveis são:
 - ar-AE / de-DE / en-US / es-ES / es-MX / fr-FR / id-ID / it-IT / ja-JP / ko-KR / pl-PL / pt-BR / ru-RU / th-TH / tr-TR / vi-VN / zh-CN / zh-TW
 
 <br>
 
-## isPlayableCharacter: 
+## 2.2.isPlayableCharacter: 
 - Filtra personagens controláveis, é do tipo boolean, não tem padrão e não é obrigatório.
 
 <br>
 
-# Dados retornados
+# 3.Dados retornados
 ### O object e o data object não tem nada indicando seu funcionamento.
 
 - _object {2}_ <br>
