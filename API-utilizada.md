@@ -7,6 +7,7 @@ A Valorant-API é uma API que contém diversas informações relacionadas a elem
 # Meio de acesso
 
 É possível acessar a base da API por meio do link:  https://dash.valorant-api.com/
+
 <br>
 
 # Métodos e autenticação
