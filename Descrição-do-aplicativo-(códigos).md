@@ -1,7 +1,7 @@
-# Classes
-<br>
+# 1.Telas
 
-## 1.Main
+
+## Main
 
 <img width="519" height="580" alt="image" src="https://github.com/user-attachments/assets/a22c0b86-6348-4bbd-8f28-8d8c8889e4b4" /> <br>
 
@@ -35,13 +35,15 @@
 
 - A telaAgente contém as classes Agentepage e _AgentspageState, sendo a classe Agentepage uma auxiliar de carregamento para a classe _AgentspageState. A classe _AgentspageState traz as informações contidas na API e as carrega como uma página individual do personagem (Agente) escolhido. Além disso, na classe também está presente a construção visual dessa página, contendo informações como: nome, foto do Agente, nome dado pelos desenvolvedores, breve descrição sobre a classe que o Agente pertence dentro do jogo e suas funções e descrição de habilidades usáveis durante a gameplay (com a imagem de cada habilidade ao lado). <br>
 
-## 2.API (classe que contém a API)
+# 2.Classes
+
+## 2.1.API (classe que contém a API)
 
 <img width="1007" height="787" alt="image" src="https://github.com/user-attachments/assets/9ee3d97b-226b-448e-a48b-8d457d296697" /><br>
 
 - A classe Api puxa as informações da valorantAPI via comando "get", utilizando a url (https) como orientação e também utilizando o arquivo Json para leitura de lista, assim, mesclando as informações e usando o Id do Agente para automatização do encontro de informações para a exibição em tela. <br>
 
-## 3.JsonAgente (contém o arquivo Json dos Agentes)
+# 3.JsonAgente (contém o arquivo Json dos Agentes)
 
 <img width="754" height="889" alt="image" src="https://github.com/user-attachments/assets/42de0732-e45a-4dee-aaee-8e05b291f984" />
 <img width="849" height="880" alt="image" src="https://github.com/user-attachments/assets/cad4a835-8a82-40b6-acf9-674044fc1fba" />
